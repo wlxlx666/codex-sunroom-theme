@@ -3,14 +3,19 @@
 <h1 align="center">晴空之室 · Sunroom</h1>
 
 <p align="center">给 Windows 版 Codex 添一扇窗。</p>
+<p align="center"><strong>原作者：<a href="https://github.com/sunmy0619">sunmy0619</a></strong> · <a href="https://github.com/sunmy0619/codex-sunroom-theme">原项目仓库</a></p>
 
 <p align="center"><strong><a href="https://www.bilibili.com/video/BV1TiCBzLEN2/">▶ 在 B 站观看宣传片</a></strong></p>
 
 <p align="center"><a href="#窗边预览">看预览</a>　·　<a href="https://github.com/wlxlx666/codex-sunroom-theme/releases/tag/v0.1.1-hotfix.3">下载 Windows 安装包</a>　·　<a href="#安装与恢复">安装与恢复</a>　·　<a href="#english">English</a></p>
 
-## 来源
+## 原作者与项目来源
 
-本仓库是由 `wlxlx666` 发布的独立维护版，源自 [sunmy0619 的晴空之室 v0.1.1](https://github.com/sunmy0619/codex-sunroom-theme/releases/tag/v0.1.1)。原作者署名及许可保留。这里的修复由本仓库维护，不是上游或 OpenAI 官方发行版。顶部宣传片与下方预览来自原项目。
+**「晴空之室」由 [sunmy0619](https://github.com/sunmy0619) 原创。** 本仓库基于[原项目的 v0.1.1](https://github.com/sunmy0619/codex-sunroom-theme/releases/tag/v0.1.1)；主题的设计、主要功能、上方宣传片和下方预览都来自原项目，原有署名与许可保留。
+
+我（`wlxlx666`）只在原版上做了少量修改和优化：修复 Windows 启动与设置保存问题，降低主题的后台开销。这是非官方维护版，不是我原创的主题，也不是原作者或 OpenAI 发布的版本。
+
+**如果你喜欢晴空之室，请多关注 [原作者 sunmy0619](https://github.com/sunmy0619)，也欢迎到 [原项目仓库](https://github.com/sunmy0619/codex-sunroom-theme) 点 Star 支持原作者。**
 
 ## 窗边预览
 
@@ -83,7 +88,7 @@ docs/ / tests/ / tools/    使用手册、回归检查与发布脚本
 
 ## English
 
-Sunroom is a cozy theme for the Microsoft Store version of Codex on Windows. It adds a window that changes with the time of day, a little dragon companion, custom icons and fonts, and an optional whisper feature. Download and extract the latest ZIP, quit Codex from the system tray, and run `python -B manage.py install` from the extracted folder. Launch it from the blue-purple cloud shortcut named 「晴空之室」. To remove Sunroom, quit it from the tray and run `python -B manage.py uninstall`. [Release v0.1.1-hotfix.3](https://github.com/wlxlx666/codex-sunroom-theme/releases/tag/v0.1.1-hotfix.3). This independent maintenance build is based on [Sunroom v0.1.1 by sunmy0619](https://github.com/sunmy0619/codex-sunroom-theme/releases/tag/v0.1.1).
+Sunroom is a cozy theme for the Microsoft Store version of Codex on Windows. It adds a window that changes with the time of day, a little dragon companion, custom icons and fonts, and an optional whisper feature. Download and extract the latest ZIP, quit Codex from the system tray, and run `python -B manage.py install` from the extracted folder. Launch it from the blue-purple cloud shortcut named 「晴空之室」. To remove Sunroom, quit it from the tray and run `python -B manage.py uninstall`. [Release v0.1.1-hotfix.3](https://github.com/wlxlx666/codex-sunroom-theme/releases/tag/v0.1.1-hotfix.3). Sunroom was originally created by [sunmy0619](https://github.com/sunmy0619). I (`wlxlx666`) made only a few Windows fixes and performance improvements to [the original v0.1.1 release](https://github.com/sunmy0619/codex-sunroom-theme/releases/tag/v0.1.1). If you enjoy Sunroom, please follow its original creator and consider starring [the upstream project](https://github.com/sunmy0619/codex-sunroom-theme).
 
 ## 许可证与致谢
 
