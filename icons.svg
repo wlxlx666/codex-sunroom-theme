@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="328" viewBox="0 0 536 328">
+  <title>晴空之室 · 原创图标源</title>
+  <style>
+    .sheet { fill:none; stroke:var(--sun-icon-ink,#595574); stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round }
+    .sun-icon-accent { stroke:var(--sun-icon-blue,#286faa) }
+    .sun-icon-accent-fill { fill:var(--sun-icon-blue,#286faa) }
+    .mist { fill:#a1ddff }
+    .lilac { fill:#d6c2ff }
+    .ink { fill:#6243a6;stroke:none }
+    .paper { fill:white;stroke:none }
+  </style>
+  <symbol id="new-chat" viewBox="0 0 24 24">
+    <path class="mist" d="M4.7 15.1a4.6 4.6 0 0 1 .7-8.6 5.8 5.8 0 0 1 10.9.4 4.4 4.4 0 0 1 2.9 5.8L15 16H9l-4.6 3z"/>
+    <path class="ink" d="M7.3 9a1 1 0 0 1 2 0v1.6a1 1 0 0 1-2 0zm5.1 0a1 1 0 0 1 2 0v1.6a1 1 0 0 1-2 0z"/>
+    <circle class="sun-icon-accent-fill" cx="18" cy="17" r="5.6"/>
+    <path stroke="white" stroke-width="1.9" d="M18 14.3v5.4m-2.7-2.7h5.4"/>
+  </symbol>
+  <symbol id="search" viewBox="0 0 24 24">
+    <path class="sun-icon-accent" stroke-width="4" d="m14 14.3 6 6"/>
+    <circle class="lilac" cx="9.5" cy="10.15" r="6.65"/>
+    <path stroke="white" stroke-width="2" d="M6.2 10q.2-2.6 2.9-3.2"/>
+    <path class="sun-icon-accent-fill" stroke="none" d="M18.7 3.05c.5 2.33 1 2.83 3.35 3.35-2.35.52-2.85 1.02-3.35 3.35-.53-2.33-1.03-2.83-3.35-3.35 2.32-.52 2.82-1.02 3.35-3.35Z"/>
+  </symbol>
+  <symbol id="send" viewBox="0 0 24 24">
+    <path class="sun-icon-accent-fill" stroke="none" fill-rule="evenodd" d="M6.65 19.25a4.72 4.72 0 0 1-.83-9.36 6.25 6.25 0 0 1 11.63-1.4 5.4 5.4 0 0 1-.53 10.76ZM11.48 7.97a.73.73 0 0 1 1.04 0l4.35 4.35a.42.42 0 0 1-.3.72h-3.12v2.95a.59.59 0 0 1-.59.59h-1.72a.59.59 0 0 1-.59-.59v-2.95H7.43a.42.42 0 0 1-.3-.72Z"/>
+  </symbol>
+  <symbol id="stop" viewBox="0 0 24 24">
+    <rect class="sun-icon-accent-fill" stroke="none" x="3.5" y="6" width="14" height="14" rx="3.4"/>
+    <polygon class="sun-icon-accent-fill" points="19,0.8 20.2,4 23.5,5.2 20.2,6.4 19,9.6 17.8,6.4 14.5,5.2 17.8,4"/>
+  </symbol>
+  <symbol id="attach" viewBox="0 0 24 24">
+    <path class="mist" d="M2.5 6.7a2 2 0 0 1 2-2h5l2.4 2.6h7.6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2Z"/>
+    <path class="sun-icon-accent" stroke-width="2.4" d="M12 10v6.5m-3.25-3.25h6.5"/>
+  </symbol>
+  <symbol id="copy" viewBox="0 0 24 24">
+    <rect class="mist sun-icon-accent" x="3" y="2.7" width="12" height="14" rx="2.5"/>
+    <rect class="lilac" stroke="none" x="8" y="8" width="12" height="13" rx="2"/>
+    <path d="M9.45 7.4h7.2l3.6 3.6v8.25c0 .99-.81 1.8-1.8 1.8h-9c-1 0-1.8-.81-1.8-1.8V9.2c0-1 .8-1.8 1.8-1.8Zm7.2 0v2.1a1.5 1.5 0 0 0 1.5 1.5h2.1m-8.75 5.75h4.9"/>
+  </symbol>
+  <symbol id="settings" viewBox="0 0 24 24">
+    <circle class="lilac" stroke="none" cx="12" cy="12" r="8"/>
+    <path d="M9.4 5.5c.68-.54.1-2.3 2.6-2.3s1.92 1.76 2.6 2.3c.62.54 2.73-.58 4.04.98 1.32 1.56.01 3.12.17 3.96.18.84 2 1.18 1.56 3.65-.44 2.47-2.26 2.01-2.91 2.5-.68.5.02 2.59-2.02 3.63-1.91.97-2.76-.67-3.44-.67s-1.53 1.64-3.44.67c-2.04-1.04-1.34-3.13-2.02-3.63-.65-.49-2.47-.03-2.91-2.5-.44-2.47 1.38-2.81 1.56-3.65.16-.84-1.15-2.4.17-3.96C6.67 4.92 8.78 6.04 9.4 5.5Z"/>
+    <circle class="sun-icon-accent" cx="12" cy="11.9" r="2.95"/>
+  </symbol>
+  <symbol id="sidebar" viewBox="0 0 24 24">
+    <rect class="mist" x="3" y="4.65" width="18" height="14.7" rx="2.4"/>
+    <rect class="lilac" stroke="none" x="4" y="5.65" width="5" height="12.7" rx="1.4"/>
+    <path d="M9 4.65v14.7"/>
+    <path class="sun-icon-accent sun-icon-direction" d="m16.6 9-3 3 3 3"/>
+  </symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path class="mist" d="M3 10 10 4q2-2 4 0l7 6v8q0 3-3 3H6q-3 0-3-3Z"/><path class="lilac sun-icon-accent" d="M9 21v-5a3 3 0 0 1 6 0v5"/><path class="ink" d="m12 5 1 2.5L15.5 9 13 10l-1 2.5-1-2.5-2.5-1L11 7.5Z"/></symbol>
+  <symbol id="library" viewBox="0 0 24 24"><g><path class="mist" d="M3 7 12 3l9 4-9 4z"/><path class="lilac sun-icon-accent" d="M3 12l9 4 9-4M3 17l9 4 9-4"/></g></symbol>
+  <symbol id="scheduled" viewBox="0 0 24 24"><g><path class="mist" d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2Z"/><path class="lilac sun-icon-accent" d="M3 10h18M8 3v4m8-4v4m-8 9 2.5 2.5L16 13"/></g></symbol>
+  <symbol id="filter" viewBox="0 0 24 24"><g><path class="mist" d="M3 7h18M3 17h18"/><path class="lilac sun-icon-accent" d="M6 7a3 3 0 1 0 6 0 3 3 0 1 0-6 0M13 17a3 3 0 1 0 6 0 3 3 0 1 0-6 0"/></g></symbol>
+  <symbol id="folder" viewBox="0 0 24 24"><g><path class="mist" d="M3 7q0-2 2-2h5l3 3h6q2 0 2 2v8q0 2-2 2H5q-2 0-2-2Z"/><path class="lilac sun-icon-accent" d="M4 11h16"/></g></symbol>
+  <symbol id="folder-open" viewBox="0 0 24 24"><g><path class="mist" d="M3 18V6q0-2 2-2h5l3 3h5q2 0 2 2"/><path class="lilac sun-icon-accent" d="M3 19l3-8h16l-3 8q-.3 1-2 1H5Z"/></g></symbol>
+  <symbol id="more" viewBox="0 0 24 24"><circle class="mist" cx="4.5" cy="12" r="2.1"/><circle class="sun-icon-accent-fill" cx="12" cy="12" r="2.5"/><circle class="lilac" cx="19.5" cy="12" r="2.1"/></symbol>
+  <symbol id="share" viewBox="0 0 24 24"><path class="mist" d="M4 12v6q0 3 3 3h10q3 0 3-3v-6l-3 3H7Z"/><path class="sun-icon-accent" stroke-width="2.5" d="M12 12V3m-5 5 5-5 5 5"/></symbol>
+  <symbol id="panel" viewBox="0 0 24 24"><g><path class="mist" d="M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2Z"/><path class="lilac sun-icon-accent" d="M15 4v16M8 9l3 3-3 3"/></g></symbol>
+  <symbol id="like" viewBox="0 0 24 24"><g><path class="mist" d="M7 10l4-5 1-3q4 0 3 6h4q3 0 2 4l-2 7q-.4 2-3 2H7Z"/><path class="lilac sun-icon-accent" d="M3 10h4v11H3Z"/></g></symbol>
+  <symbol id="listen" viewBox="0 0 24 24"><g><path class="mist" d="M3 9h4l6-5v16l-6-5H3Z"/><path class="lilac sun-icon-accent" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></g></symbol>
+  <symbol id="mic" viewBox="0 0 24 24"><g><path class="mist" d="M9 6a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0Z"/><path class="lilac sun-icon-accent" d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></g></symbol>
+  <symbol id="voice" viewBox="0 0 24 24"><g><path class="mist" d="M3 10v4m9-11v18m9-11v4"/><path class="lilac sun-icon-accent" d="M7.5 7v10m9-11v12"/></g></symbol>
+  <symbol id="select" viewBox="0 0 24 24"><g><path class="mist" d="M5 9l7 7"/><path class="lilac sun-icon-accent" d="M12 16l7-7"/></g></symbol>
+  <symbol id="permissions" viewBox="0 0 24 24"><g><path class="mist" d="M12 3 4 6v6q0 5 8 9 8-4 8-9V6Z"/><path class="lilac sun-icon-accent" d="M8 12l3 3 5-6"/></g></symbol>
+  <symbol id="reasoning" viewBox="0 0 24 24"><g><path class="mist" d="M8 17Q1 9 7 5a8 8 0 0 1 10 0q6 4-1 12Z"/><path class="lilac sun-icon-accent" d="M10 21h4M12 17v-6m-2-1 2 2 2-2"/></g></symbol>
+  <symbol id="dislike" viewBox="0 0 24 24"><g transform="rotate(180 12 12)"><path class="mist" d="M7 10l4-5 1-3q4 0 3 6h4q3 0 2 4l-2 7q-.4 2-3 2H7Z"/><path class="lilac sun-icon-accent" d="M3 10h4v11H3Z"/></g></symbol>
+  <symbol id="space" viewBox="0 0 24 24"><rect class="lilac" x="8" y="3" width="13" height="16" rx="3" transform="rotate(12 14 10)"/><rect class="mist sun-icon-accent" x="3" y="6" width="13" height="15" rx="3" transform="rotate(-9 9 13)"/><path class="ink" d="m9 9 1.3 3.1 3.3.7-3 1.4-.8 3.3-1.4-3-3.3-.9 3.1-1.3Z"/></symbol>
+  <symbol id="plugins" viewBox="0 0 24 24"><rect class="mist" x="3" y="3" width="7" height="7" rx="2.3"/><rect class="lilac" x="3" y="14" width="7" height="7" rx="2.3"/><rect class="mist" x="14" y="14" width="7" height="7" rx="2.3"/><path class="sun-icon-accent-fill" d="M17.5 1.3 19 5l3.7 1.5-3.7 1.4-1.5 3.7L16 8l-3.7-1.5L16 5Z"/></symbol>
+  <symbol id="branches" viewBox="0 0 24 24"><path d="M6 7v10m12 0v-6q0-5-6-5m2.6-3-3 3 3 3"/><circle class="mist" cx="6" cy="5" r="2.7"/><circle class="lilac" cx="6" cy="19" r="2.7"/><circle class="mist sun-icon-accent" cx="18" cy="19" r="2.7"/></symbol>
+  <symbol id="orbit" viewBox="0 0 24 24"><circle class="lilac" cx="12" cy="12" r="7.9"/><path class="sun-icon-accent" d="M4.8 11Q-3 22 11 16t9-11"/><path class="paper" d="m12 5 1.1 3.1L16 9.2l-3 1.1-1 3-1.2-3-3-1.1L11 8Z"/></symbol>
+  <symbol id="outline" viewBox="0 0 24 24"><path d="M10 5h10M10 12h10M10 19h7"/><circle class="mist sun-icon-accent" cx="4.5" cy="5" r="2"/><circle class="lilac" cx="4.5" cy="12" r="2"/><circle class="mist sun-icon-accent" cx="4.5" cy="19" r="2"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path class="mist" d="M15 4Q6 11 6 12t9 8l2-2-6-6 6-6Z"/></symbol>
+  <symbol id="forward" viewBox="0 0 24 24"><path class="lilac" d="M9 4q9 7 9 8t-9 8l-2-2 6-6-6-6Z"/></symbol>
+  <symbol id="activity" viewBox="0 0 24 24"><path class="mist" d="M5 11a7 7 0 0 1 14 0q0 4 2 6H3q2-2 2-6Z"/><path class="sun-icon-accent" d="M10 20q2 3 4 0M12 2v2"/></symbol>
+  <g class="sheet">
+    <use href="#new-chat" x="20" y="14" width="44" height="44"/>
+    <use href="#search" x="84" y="14" width="44" height="44"/>
+    <use href="#send" x="148" y="14" width="44" height="44"/>
+    <use href="#stop" x="212" y="14" width="44" height="44"/>
+    <use href="#attach" x="276" y="14" width="44" height="44"/>
+    <use href="#copy" x="340" y="14" width="44" height="44"/>
+    <use href="#settings" x="404" y="14" width="44" height="44"/>
+    <use href="#sidebar" x="468" y="14" width="44" height="44"/>
+    <use href="#home" x="20" y="78" width="44" height="44"/>
+    <use href="#library" x="84" y="78" width="44" height="44"/>
+    <use href="#scheduled" x="148" y="78" width="44" height="44"/>
+    <use href="#filter" x="212" y="78" width="44" height="44"/>
+    <use href="#folder" x="276" y="78" width="44" height="44"/>
+    <use href="#folder-open" x="340" y="78" width="44" height="44"/>
+    <use href="#more" x="404" y="78" width="44" height="44"/>
+    <use href="#share" x="468" y="78" width="44" height="44"/>
+    <use href="#panel" x="20" y="142" width="44" height="44"/>
+    <use href="#like" x="84" y="142" width="44" height="44"/>
+    <use href="#listen" x="148" y="142" width="44" height="44"/>
+    <use href="#mic" x="212" y="142" width="44" height="44"/>
+    <use href="#voice" x="276" y="142" width="44" height="44"/>
+    <use href="#select" x="340" y="142" width="44" height="44"/>
+    <use href="#permissions" x="404" y="142" width="44" height="44"/>
+    <use href="#reasoning" x="468" y="142" width="44" height="44"/>
+    <use href="#dislike" x="20" y="206" width="44" height="44"/>
+    <use href="#space" x="84" y="206" width="44" height="44"/>
+    <use href="#plugins" x="148" y="206" width="44" height="44"/>
+    <use href="#branches" x="212" y="206" width="44" height="44"/>
+    <use href="#orbit" x="276" y="206" width="44" height="44"/>
+    <use href="#outline" x="340" y="206" width="44" height="44"/>
+    <use href="#back" x="404" y="206" width="44" height="44"/>
+    <use href="#forward" x="468" y="206" width="44" height="44"/>
+    <use href="#activity" x="20" y="270" width="44" height="44"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+晴空之室 · 字体来源与许可
+
+本项目原创字样随晴空之室主题提供。
+
+sunroom-cloud-round.ttf　云朵圆体，308 个字符，其中 224 个汉字。
+sunroom-lily-note.ttf　铃兰手札，70 字符试样。
+sunroom-horn-pudding.ttf　龙角布丁，70 字符试样。
+
+sunroom-cloud-supplement.woff2　Cloud Companion CN，6539 个补充汉字。
+补字字体基于 Cyano Hao 的 Resource Han Rounded CN Regular v0.990 改作，
+保留上游版权，按 SIL Open Font License 1.1 提供。详见 cloud-supplement-ofl.txt。
+上游版本：https://github.com/CyanoHao/Resource-Han-Rounded/releases/tag/v0.990
+
+云朵圆体和补字字体配合覆盖 GB 2312 全部 6763 个汉字。
